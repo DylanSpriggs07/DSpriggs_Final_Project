@@ -65,3 +65,15 @@ Each expense will be saved as a dictionary. For example:
     "date": "2026-11-06"
 }
 
+## Milestons
+Add expenses
+View all expenses
+View total spending
+Searching by category
+Deleting an expense
+Exiting the function
+
+## Challenges
+Making it all work within VS Code
+Make sure it is easy to read and understand
+Make sure it can remember your expenses
